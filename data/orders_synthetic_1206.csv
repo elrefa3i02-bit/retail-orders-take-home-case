@@ -1,0 +1,1207 @@
+order_id,order_date,channel,category,status,amount
+5076,2024-06-22,store,Home Decor,completed,50.13
+5734,2024-09-12,app,Furniture,completed,291.7
+5496,2024-07-15,app,Accessories,completed,145.14
+5760,2024-09-10,web,Electronics,completed,147.23
+6110,2024-03-25,web,Apparel,completed,75.77
+5428,2024-03-29,store,Accessories,completed,113.37
+6181,2024-12-29,app,Electronics,completed,54.76
+5813,2024-03-30,app,Accessories,completed,112.0
+6176,2024-12-10,app,Electronics,completed,100.23
+6085,2024-07-30,store,Accessories,completed,127.91
+6142,2024-10-10,store,Accessories,completed,79.67
+5598,2024-03-12,web,Furniture,completed,227.28
+5096,2024-08-12,web,Electronics,completed,184.97
+6088,2024-04-16,store,Sports,completed,100.82
+5571,2024-07-28,store,Sports,refunded,92.36
+5425,2024-07-23,app,Accessories,completed,100.94
+5426,2024-05-24,web,Electronics,completed,270.03
+6117,2024-06-15,app,Accessories,completed,124.39
+5681,2024-04-30,web,Home Decor,completed,85.95
+5040,2024-02-04,app,Accessories,completed,112.53
+5750,2024-06-24,app,Sports,completed,104.63
+5502,2024-07-09,web,Electronics,completed,206.87
+5420,2024-03-28,app,Home Decor,completed,86.06
+6146,2024-10-09,store,Electronics,completed,48.17
+5529,2024-06-26,app,Electronics,completed,244.6
+5944,2024-12-05,store,Electronics,completed,210.29
+5921,2024-10-08,app,Furniture,completed,277.7
+5305,2024-11-09,web,Electronics,refunded,133.77
+5982,2024-01-13,app,Apparel,completed,78.79
+5677,2024-08-25,app,Electronics,refunded,280.98
+6026,2024-06-14,app,Electronics,completed,179.2
+6172,2024-11-21,store,Furniture,completed,136.32
+6065,2024-09-30,app,Sports,completed,137.37
+5830,2024-07-15,store,Furniture,completed,262.19
+5431,2024-03-28,app,Accessories,refunded,161.98
+6018,2024-02-06,store,Electronics,completed,228.24
+5361,2024-10-30,web,Furniture,completed,219.57
+6086,2024-11-12,web,Accessories,completed,150.36
+5465,2024-03-02,store,Electronics,completed,235.07
+5539,2024-12-28,app,Apparel,refunded,31.64
+5463,2024-03-08,web,Electronics,completed,171.39
+5129,2024-04-25,web,Electronics,completed,230.52
+5815,2024-09-06,app,Furniture,completed,287.36
+5203,2024-09-06,app,Accessories,completed,61.11
+5376,2024-07-22,store,Accessories,completed,55.68
+6143,2024-02-14,web,Electronics,refunded,279.95
+5558,2024-04-16,web,Apparel,completed,137.34
+5165,2024-10-05,store,Apparel,completed,105.13
+5382,2024-02-05,store,Electronics,completed,216.1
+6192,2024-06-15,web,Accessories,completed,99.66
+5234,2024-11-26,web,Accessories,completed,185.11
+5866,2024-11-21,web,Accessories,completed,89.03
+5188,2024-11-26,store,Sports,completed,186.36
+6038,2024-11-03,app,Accessories,completed,116.79
+5884,2024-06-11,web,Accessories,completed,123.97
+5824,2024-03-23,web,Electronics,completed,292.89
+6180,2024-02-27,app,Electronics,completed,155.17
+5835,2024-11-29,store,Accessories,completed,145.46
+5799,2024-09-22,store,Electronics,completed,113.29
+5715,2024-08-07,web,Accessories,completed,105.99
+5289,2024-11-17,app,Apparel,completed,69.86
+6040,2024-12-25,app,Electronics,completed,133.85
+5767,2024-05-05,app,Electronics,completed,204.68
+5865,2024-08-13,app,Sports,completed,49.82
+5890,2024-07-26,store,Home Decor,completed,92.66
+5973,2024-08-29,app,Accessories,refunded,112.43
+5728,2024-11-12,store,Apparel,completed,74.01
+5371,2024-10-12,web,Furniture,completed,178.36
+5229,2024-05-14,app,Electronics,completed,216.53
+6125,2024-12-03,web,Accessories,completed,123.38
+5603,2024-09-26,store,Accessories,completed,87.34
+5662,2024-09-21,store,Electronics,completed,28.23
+6151,2024-05-16,store,Sports,completed,111.95
+5687,2024-12-29,web,Home Decor,completed,76.59
+5189,2024-02-20,app,Apparel,completed,44.26
+5759,2024-01-04,app,Furniture,completed,284.05
+5334,,app,Home Decor,completed,133.92
+5033,2024-10-04,web,Electronics,completed,209.35
+5379,2024-03-07,web,Apparel,completed,91.85
+5079,2024-06-29,store,Furniture,completed,276.86
+5776,2024-09-23,store,Sports,completed,108.15
+6066,2024-01-18,app,Accessories,completed,136.19
+5164,2024-02-08,store,Accessories,completed,121.39
+5002,2024-05-10,store,Electronics,completed,106.61
+5269,2024-10-22,store,Accessories,completed,104.23
+5082,2024-08-11,web,Accessories,refunded,65.04
+5960,2024-04-13,web,Accessories,completed,170.95
+5497,2024-01-08,app,Accessories,completed,111.74
+6112,,web,Accessories,completed,128.22
+5416,2024-10-09,store,Apparel,completed,86.53
+6046,2024-06-14,app,Furniture,refunded,209.79
+5297,2024-08-27,web,Home Decor,completed,42.96
+5739,2024-02-19,app,Electronics,refunded,114.05
+5724,2024-03-15,app,Sports,completed,97.82
+5649,2024-03-08,store,Electronics,completed,181.18
+5531,2024-02-23,app,Electronics,completed,103.46
+5251,2024-04-01,web,Apparel,completed,89.49
+5707,2024-01-26,store,Furniture,completed,153.6
+5308,2024-04-05,store,Accessories,completed,127.56
+5535,2024-10-14,store,Electronics,completed,143.48
+5678,2024-04-12,web,Accessories,completed,88.14
+5074,2024-08-30,web,Furniture,completed,211.85
+5719,2024-05-15,web,Home Decor,completed,31.08
+5235,2024-09-02,store,Sports,completed,109.72
+5974,2024-02-29,app,Sports,completed,85.49
+5499,2024-07-29,web,Electronics,completed,230.56
+5966,2024-11-14,store,Electronics,completed,172.03
+5362,2024-05-20,web,Home Decor,completed,102.94
+5859,2024-09-25,web,Furniture,completed,384.27
+5574,2024-10-21,app,Electronics,completed,184.41
+6109,2024-05-19,store,Sports,completed,144.24
+5882,2024-09-30,store,Accessories,completed,166.98
+5939,2024-01-01,app,Electronics,completed,143.17
+5843,2024-06-03,store,Apparel,completed,58.03
+5926,2024-10-24,store,Accessories,completed,117.15
+6137,2024-10-29,app,Electronics,completed,137.57
+5647,2024-03-12,web,Electronics,completed,199.21
+5522,2024-09-09,store,Apparel,completed,80.51
+5086,2024-04-10,store,Apparel,completed,93.6
+5133,2024-08-17,store,Electronics,completed,180.15
+5161,2024-07-18,app,Accessories,completed,96.33
+5559,2024-12-26,app,Furniture,completed,166.55
+5951,2024-03-19,store,Furniture,completed,327.39
+6159,2024-03-17,app,Accessories,completed,124.27
+5105,2024-10-31,app,Accessories,completed,92.67
+5267,2024-08-20,web,Home Decor,completed,101.98
+6012,2024-04-01,store,Electronics,refunded,78.66
+5433,2024-01-05,app,Apparel,completed,91.72
+5430,2024-07-29,app,Home Decor,completed,54.1
+5596,2024-06-11,store,Apparel,completed,36.93
+5448,2024-07-31,store,Electronics,completed,211.12
+5582,2024-10-24,web,Accessories,completed,55.3
+6013,2024-12-19,web,Electronics,refunded,224.29
+5705,2024-02-06,app,Sports,completed,97.32
+5052,2024-05-10,app,Home Decor,completed,81.77
+5506,2024-09-21,app,Apparel,completed,71.88
+5771,2024-01-12,web,Home Decor,completed,121.35
+5730,2024-11-13,store,Electronics,completed,221.42
+5298,2024-09-17,store,Electronics,completed,229.29
+5457,2024-04-30,store,Accessories,completed,151.68
+5197,2024-04-03,app,Electronics,completed,228.37
+5612,2024-12-01,web,Sports,completed,162.01
+5586,2024-06-23,web,Electronics,completed,201.36
+6090,2024-12-13,app,Electronics,completed,214.84
+5136,2024-09-08,web,Furniture,refunded,144.79
+5015,2024-03-27,web,Furniture,completed,151.49
+5273,2024-04-02,web,Furniture,completed,255.31
+5984,2024-05-09,store,Apparel,completed,74.92
+5723,2024-11-06,store,Sports,completed,119.66
+5170,2024-10-22,web,Furniture,completed,153.86
+5594,2024-10-25,store,Electronics,completed,249.74
+5902,,web,Electronics,completed,223.41
+6120,2024-06-02,web,Accessories,completed,169.39
+5222,2024-05-16,app,Furniture,completed,216.32
+5407,2024-08-22,app,Furniture,completed,170.36
+5600,2024-05-08,store,Accessories,completed,138.42
+6151,2024-05-16,store,Sports,completed,111.95
+5375,2024-10-29,web,Accessories,completed,121.29
+5570,2024-04-25,app,Electronics,completed,5
+6057,2024-09-30,web,Furniture,completed,412.5
+5069,2024-02-27,web,Electronics,completed,192.95
+5038,2024-11-27,app,Electronics,completed,206.53
+5368,2024-09-25,store,Electronics,completed,153.51
+5130,2024-08-22,web,Sports,completed,52.34
+5777,2024-03-04,web,Furniture,completed,59.5
+5992,2024-04-08,store,Accessories,completed,149.39
+5548,2024-06-05,app,Furniture,completed,123.7
+5763,2024-11-04,store,Electronics,refunded,166.4
+5011,2024-09-20,store,Apparel,completed,0
+5774,2024-06-26,store,Apparel,completed,86.37
+5836,2024-07-06,web,Accessories,completed,98.0
+5623,2024-04-18,web,Electronics,completed,177.57
+6045,2024-07-09,store,Furniture,completed,265.95
+5864,2024-04-15,web,Sports,refunded,116.54
+5833,2024-09-03,store,Electronics,completed,173.57
+5110,2024-11-16,app,Electronics,completed,101.57
+5533,2024-01-10,app,Furniture,completed,131.67
+5248,2024-06-07,web,Electronics,completed,156.54
+5958,2024-01-28,web,Apparel,completed,138.26
+6039,2024-03-27,web,Furniture,completed,304.27
+5259,2024-08-20,web,Electronics,completed,116.65
+5483,2024-05-31,store,Electronics,refunded,189.57
+5812,2024-06-03,web,Apparel,completed,129.33
+5241,2024-07-27,store,Electronics,completed,67.14
+5625,2024-12-07,store,Electronics,completed,262.52
+5312,2024-03-14,app,Apparel,completed,69.39
+5933,2024-08-21,app,Electronics,completed,185.25
+5447,2024-10-11,app,Accessories,completed,113.16
+5318,2024-05-01,web,Apparel,completed,115.12
+5733,2024-03-12,web,Apparel,completed,41.59
+6091,2024-05-20,app,Accessories,completed,-72.89
+5626,2024-01-15,store,Electronics,completed,212.94
+5386,2024-05-24,app,Accessories,completed,135.3
+5694,2024-03-14,web,Apparel,completed,113.35
+5232,2024-12-21,store,Apparel,completed,45.09
+5041,2024-03-10,store,Sports,completed,137.22
+5394,2024-06-14,store,Furniture,completed,233.38
+5504,2024-02-22,store,Electronics,completed,104.85
+5627,2024-01-16,web,Apparel,completed,78.36
+6030,2024-11-08,app,Accessories,completed,31.11
+5869,2024-06-08,web,Accessories,completed,96.03
+5329,2024-12-08,app,Apparel,completed,60.87
+6174,2024-11-25,web,Home Decor,completed,105.69
+5860,2024-04-08,app,Electronics,completed,142.67
+5004,2024-04-24,store,Home Decor,completed,68.49
+5643,2024-09-04,app,Accessories,completed,163.61
+5083,2024-12-22,web,Electronics,completed,156.16
+5280,2024-11-16,store,Electronics,completed,218.53
+5302,2024-05-20,web,Furniture,completed,316.43
+5683,2024-06-08,web,Furniture,completed,61.95
+5567,2024-07-17,store,Electronics,completed,138.48
+5530,2024-02-29,store,Furniture,completed,235.43
+6164,2024-01-04,store,Accessories,completed,108.81
+5021,2024-05-11,app,Accessories,completed,123.69
+5917,2024-05-13,store,Electronics,completed,131.21
+5292,2024-04-23,web,Furniture,completed,336.2
+5844,2024-04-19,app,Electronics,completed,150.12
+6070,2024-07-02,store,Electronics,refunded,208.18
+5272,2024-11-20,app,Electronics,completed,107.75
+5408,2024-05-23,app,Accessories,completed,29.48
+5800,2024-05-07,web,Furniture,completed,242.89
+5779,2024-12-06,store,Accessories,completed,159.53
+5027,2024-09-17,store,Furniture,completed,270.18
+5090,2024-05-03,app,Apparel,completed,89.12
+6069,2024-07-05,web,Apparel,completed,29.09
+5762,2024-07-24,store,Home Decor,completed,86.99
+5284,2024-11-12,web,Accessories,completed,73.94
+5526,2024-02-05,web,Apparel,completed,113.59
+5198,2024-07-15,web,Furniture,completed,173.33
+5008,2024-10-25,web,Sports,completed,133.51
+5691,2024-01-15,store,Accessories,completed,62.51
+5742,2024-11-18,app,Electronics,completed,77.23
+6100,2024-01-17,app,Accessories,completed,124.34
+5228,2024-08-14,store,Accessories,completed,110.42
+5295,2024-04-12,app,Sports,completed,135.05
+5621,2024-02-20,web,Electronics,completed,206.27
+5466,2024-08-14,app,Electronics,completed,239.44
+6153,2024-08-11,app,Accessories,completed,159.06
+5326,2024-03-12,app,Sports,completed,88.31
+5089,2024-10-08,store,Home Decor,refunded,58.88
+5544,2024-10-18,store,Electronics,completed,164.79
+5797,2024-10-03,store,Accessories,refunded,128.64
+5028,2024-10-06,store,Furniture,completed,327.83
+5601,2024-01-22,web,Sports,completed ,47.32
+5590,2024-07-04,app,Apparel,completed,61.79
+6128,2024-05-25,store,Furniture,completed,308.28
+5424,2024-12-16,app,Furniture,completed,334.84
+5296,2024-07-10,app,Furniture,completed,244.5
+5345,2024-08-30,store,Accessories,completed,92.55
+5489,2024-12-23,web,Accessories,completed,81.8
+5209,2024-12-24,app,Accessories,refunded,47.53
+5635,2024-12-03,store,Furniture,completed,150.08
+6063,2024-06-16,web,Home Decor,completed,80.68
+5940,2024-02-05,store,Furniture,refunded,258.39
+5419,2024-01-26,app,Accessories,refunded,123.06
+5257,2024-01-01,store,Accessories,completed,129.24
+5701,2024-07-14,app,Electronics,completed,256.12
+5167,2024-02-03,web,Apparel,completed,92.12
+6182,2024-10-22,app,Apparel,completed,30.58
+5230,2024-10-09,web,Accessories,completed,123.97
+5685,2024-04-29,app,Apparel,completed,60.22
+5283,2024-06-28,app,Accessories,completed,83.5
+5039,2024-08-06,app,Home Decor,completed,97.31
+5247,2024-10-12,web,Electronics,completed,195.67
+5166,2024-12-03,store,Accessories,refunded,108.33
+5261,2024-09-28,store,Accessories,completed,80.97
+5410,2024-03-22,app,Home Decor,completed,85.91
+5712,2024-12-26,app,Electronics,completed,36.49
+5265,2024-11-24,store,Apparel,completed,103.52
+5978,2024-01-28,web,Sports,completed,131.67
+6108,2024-06-01,store,Electronics,completed,141.14
+5853,2024-03-02,web,Home Decor,completed,110.21
+5842,2024-10-03,app,Apparel,completed,64.95
+6129,2024-06-24,app,Accessories,refunded,80.68
+5671,2024-07-21,web,Electronics,completed,120.5
+5440,2024-06-23,web,Furniture,completed,329.57
+5967,2024-08-30,web,Electronics,completed,198.61
+5405,2024-03-10,store,Accessories,completed,65.36
+5202,2024-04-06,store,Furniture,completed,127.14
+6124,2024-01-09,app,Home Decor,completed,62.88
+5703,2024-10-09,store,Electronics,completed,172.97
+5791,2024-06-01,web,Accessories,completed,126.12
+5111,2024-01-13,web,Sports,completed,113.95
+5872,2024-06-10,app,Electronics,completed,203.74
+5411,2024-08-18,web,Accessories,completed,114.5
+5190,2024-08-11,web,Furniture,completed,220.64
+5048,2024-02-05,store,Sports,completed,108.76
+5270,2024-04-10,store,Apparel,completed,66.49
+5616,2024-03-20,web,Electronics,completed,130.29
+5561,2024-02-12,store,Electronics,completed,223.92
+5401,2024-11-25,store,Furniture,refunded,134.93
+6149,2024-07-10,store,Electronics,completed,127.04
+5895,2024-07-01,store,Sports,completed,45.65
+5471,2024-03-29,app,Furniture,completed,113.52
+5928,2024-10-29,web,Apparel,completed,69.39
+5735,2024-03-20,app,Accessories,completed,78.04
+5218,2024-11-04,store,Accessories,completed,156.38
+5121,2024-01-09,app,Sports,completed,96.52
+5808,2024-05-02,app,Apparel,completed,70.39
+5031,2024-12-20,store,Sports,completed,131.05
+5613,2024-08-16,store,Electronics,completed,201.76
+5317,2024-09-21,app,Accessories,completed,124.53
+5139,2024-02-26,web,Electronics,completed,306.32
+6131,2024-05-31,app,Accessories,completed,131.78
+5013,2024-05-22,web,Electronics,completed,277.01
+6098,2024-08-31,web,Furniture,completed,287.02
+5472,2024-01-16,store,Furniture,completed,258.55
+5115,2024-07-31,app,Accessories,completed,47.13
+5475,2024-08-27,web,Apparel,completed,81.7
+5277,2024-10-10,store,Accessories,completed,125.35
+6162,2024-05-18,app,Home Decor,completed,81.88
+6059,2024-01-29,web,Apparel,completed,44.19
+5905,2024-09-11,web,Apparel,completed,61.28
+5328,2024-01-19,app,Home Decor,completed,131.1
+5143,2024-04-17,store,Electronics,completed,156.2
+5645,2024-12-21,web,Accessories,completed,94.51
+5563,2024-07-01,store,Furniture,completed,97.85
+5825,2024-11-11,web,Accessories,completed,145.36
+5441,2024-01-11,app,Electronics,completed,117.56
+5738,2024-07-28,web,Apparel,refunded,112.72
+5413,2024-06-11,store,Electronics,completed,212.16
+5713,2024-12-04,web,Home Decor,completed,108.59
+6041,2024-01-21,app,Accessories,completed,54.32
+6067,2024-05-11,app,Electronics,completed,96.11
+6170,2024-04-06,web,Electronics,completed,135.08
+5456,2024-10-29,store,Sports,completed,5
+5245,2024-07-07,app,Sports,completed,150.57
+5185,2024-01-14,web,Accessories,completed,89.14
+5610,2024-04-12,store,Home Decor,completed,120.56
+5356,2024-01-22,store,Home Decor,completed,147.26
+5378,2024-09-30,store,Furniture,completed,245.26
+5194,2024-10-09,web,Sports,completed,101.15
+5211,2024-12-13,store,Apparel,completed,55.26
+5316,2024-10-21,web,Accessories,completed,75.4
+6118,2024-07-09,store,Sports,completed,87.99
+5717,2024-01-24,web,Accessories,completed,87.6
+5237,2024-01-28,store,Furniture,completed,228.72
+5930,2024-12-26,app,Apparel,completed,105.16
+5614,2024-08-17,app,Electronics,completed,151.9
+5195,2024-12-21,web,Electronics,refunded,109.95
+5454,2024-03-26,store,Sports,completed,122.14
+5219,2024-01-17,web,Home Decor,completed,114.01
+5557,2024-03-10,store,Electronics,completed,126.99
+5201,2024-06-14,store,Electronics,completed,14500.0
+5449,2024-08-06,store,Home Decor,completed,31.29
+5032,2024-01-27,store,Apparel,completed,103.05
+6002,2024-09-19,store,Home Decor,completed,90.91
+5461,2024-07-26,web,Furniture,completed,178.5
+5435,2024-06-20,app,Home Decor,completed,90.61
+5176,2024-05-01,web,Furniture,completed,292.09
+5757,2024-08-24,app,Electronics,completed,321.29
+5396,2024-12-25,store,Sports,completed,188.96
+5784,2024-06-24,store,Sports,completed,163.93
+5373,2024-10-29,app,Sports,completed,117.31
+5450,2024-12-04,store,Apparel,completed,111.59
+5910,2024-05-19,store,Furniture,completed,362.36
+5056,2024-07-09,app,Electronics,completed,96.01
+5832,2024-09-07,app,Electronics,completed,127.21
+5633,2024-06-26,store,Apparel,completed,50.4
+6148,2024-07-04,web,Accessories,completed,81.21
+5026,2024-11-01,app,Apparel,completed,115.91
+5927,2024-06-14,app,Accessories,completed,118.86
+5775,2024-11-23,app,Home Decor,completed,90.22
+5178,2024-01-13,app,Furniture,completed,238.52
+5336,2024-07-04,store,Furniture,completed,79.56
+5692,2024-07-27,store,Accessories,completed,119.52
+5749,2024-04-15,app,Electronics,completed,207.99
+5655,2024-02-07,web,Apparel,completed,83.86
+5114,2024-05-25,store,Sports,completed,60.18
+5251,2024-04-01,web,Apparel,completed,89.49
+5569,2024-12-29,web,Furniture,completed,198.72
+6166,2024-11-26,store,Electronics,completed,290.74
+5346,2024-10-24,web,Sports,completed,154.92
+5654,2024-05-03,app,Furniture,refunded,125.2
+5639,2024-05-10,app,Sports,completed,87.93
+6152,2024-03-28,store,Home Decor,completed,88.55
+5049,2024-11-03,app,Electronics,completed,113.56
+6025,2024-07-20,store,Electronics,completed,325.88
+5680,2024-07-31,store,Furniture,completed,211.13
+5307,2024-02-10,web,Sports,completed,127.57
+5108,2024-10-14,store,Electronics,completed,286.12
+5477,2024-11-19,store,Accessories,completed,122.38
+5174,2024-07-18,store,Accessories,completed,109.91
+6000,2024-06-09,app,Accessories,completed,43.77
+5227,2024-05-17,web,Apparel,completed,33.45
+5826,2024-12-20,store,Accessories,completed,148.58
+5068,2024-07-17,store,Electronics,completed,151.48
+5803,2024-09-08,web,Furniture,completed,374.95
+6072,2024-07-30,app,Furniture,completed,227.83
+6033,2024-04-25,app,Furniture,completed,55.37
+5856,2024-04-16,web,Sports,completed,135.86
+5880,2024-03-13,web,Accessories,completed,53.2
+6187,2024-05-01,store,Electronics,completed,196.68
+5998,2024-05-09,web,Furniture,completed,107.72
+5364,2024-06-17,app,Accessories,completed,168.2
+5788,2024-12-11,web,Sports,completed,148.36
+5850,2024-08-10,store,Apparel,completed,72.83
+6053,2024-03-29,web,Accessories,completed,113.7
+5744,2024-03-16,web,Electronics,completed,200.44
+6095,2024-12-25,app,Accessories,completed,69.68
+6169,2024-03-04,web,Accessories,completed,151.53
+5393,2024-01-30,app,Apparel,completed,77.85
+5914,2024-03-18,web,Electronics,refunded,63.23
+6089,2024-11-01,store,Sports,completed,79.01
+5888,2024-12-14,app,Accessories,completed,106.17
+6044,2024-09-06,app,Apparel,refunded,61.14
+5097,2024-07-17,app,Apparel,completed,107.5
+6136,2024-08-06,app,Accessories,completed,130.51
+5179,2024-01-17,web,Accessories,refunded,105.87
+5152,2024-03-24,store,Accessories,completed,81.51
+6082,2024-12-29,web,Accessories,completed,145.18
+5686,2024-04-29,store,Furniture,completed,280.48
+5315,2024-05-27,web,Accessories,completed,110.5
+5486,2024-08-03,store,Accessories,completed,54.09
+5804,2024-08-28,app,Electronics,refunded,238.56
+5587,2024-11-21,app,Apparel,completed,111.51
+5525,2024-03-21,web,Electronics,completed,177.27
+5372,2024-05-17,store,Electronics,completed,145.37
+5243,2024-08-04,store,Sports,completed,232.42
+5907,2024-07-19,app,Electronics,completed,179.01
+5827,2024-03-13,store,Accessories,completed,78.08
+6054,2024-05-29,store,Furniture,completed,267.43
+5332,2024-03-17,store,Electronics,completed,170.3
+5551,2024-05-20,app,Electronics,completed,220.27
+5406,2024-02-02,store,Furniture,completed,90.76
+5821,2024-11-17,web,Accessories,completed,120.23
+5754,2024-09-22,app,Furniture,completed,389.8
+5819,2024-09-15,app,Electronics,completed,127.85
+5239,2024-08-30,web,Accessories,completed,115.35
+5107,2024-01-10,app,Accessories,completed,209.01
+5311,2024-04-02,app,Electronics,completed,125.68
+6171,2024-02-27,app,Furniture,completed,369.63
+5934,2024-05-20,store,Sports,completed,160.33
+5077,2024-02-20,app,Furniture,completed,324.95
+5212,2024-11-26,app,Accessories,completed,134.48
+5564,2024-05-03,app,Electronics,completed,179.94
+5695,2024-06-29,store,Accessories,completed,83.73
+5656,2024-04-28,app,Electronics,completed,193.12
+5256,2024-03-12,web,Furniture,completed,215.37
+5513,2024-08-11,store,Sports,completed,194.97
+5725,2024-09-25,app,Apparel,completed,75.69
+5900,2024-08-25,web,Accessories,completed,168.06
+5187,2024-04-26,store,Electronics,completed,236.15
+5104,2024-03-11,app,Electronics,completed,142.6
+5340,2024-12-12,app,Apparel,completed,49.69
+6029,2024-03-19,store,Apparel,completed,87.51
+5109,2024-06-20,app,Furniture,completed,277.31
+5003,2024-06-04,store,Electronics,completed,221.87
+5534,2024-11-29,app,Accessories,completed,146.35
+6114,2024-03-15,app,Furniture,completed,172.99
+5852,2024-03-18,store,Electronics,completed,273.54
+5698,2024-07-24,web,Home Decor,completed,53.35
+5113,2024-10-05,app,Apparel,completed,95.94
+5481,2024-07-31,store,Home Decor,refunded,101.15
+6126,2024-09-14,store,Home Decor,completed,98.11
+5811,2024-12-28,app,Accessories,refunded,101.18
+5935,2024-12-16,store,Accessories,completed,107.46
+5149,2024-01-20,web,Furniture,completed,145.68
+5549,2024-01-27,web,Electronics,refunded,139.56
+5347,2024-03-18,store,Home Decor,completed,86.54
+5536,2024-07-08,app,Electronics,refunded,221.04
+5537,2024-11-10,app,Sports,completed,95.68
+6101,2024-04-25,web,Home Decor,completed,116.64
+6158,2024-06-21,store,Home Decor,refunded,81.81
+5684,2024-05-24,app,Electronics,completed,256.55
+5740,2024-03-31,store,Sports,completed,155.06
+5765,2024-07-09,web,Home Decor,completed,86.5
+5688,2024-08-28,web,Sports,completed,37.05
+5975,2024-03-11,web,Accessories,completed,116.83
+5664,2024-06-09,store,Electronics,completed,119.88
+5065,2024-11-21,app,Electronics,completed,272.64
+5971,2024-11-23,web,Accessories,completed,93.74
+6005,2024-06-19,app,Sports,completed,130.11
+5402,2024-06-14,app,Apparel,completed,38.95
+5337,2024-12-25,app,Accessories,completed,70.25
+5476,2024-12-02,web,Accessories,completed,107.34
+5682,2024-01-26,app,Electronics,completed,130.1
+5572,2024-01-17,app,Apparel,completed,86.56
+5555,2024-05-27,app,Accessories,completed,47.53
+5699,2024-04-04,store,Sports,completed,104.83
+5588,2024-12-20,web,Electronics,completed,44.45
+5995,2024-08-31,store,Accessories,completed,114.72
+5913,2024-02-21,store,Accessories,completed,154.83
+5976,2024-10-06,web,Electronics,completed,165.8
+5747,2024-10-10,app,Sports,completed,90.66
+6017,2024-06-09,store,Electronics,completed,141.98
+5903,2024-10-18,app,Accessories,completed,168.47
+5254,2024-12-07,web,Accessories,completed,101.04
+5908,2024-05-12,store,Home Decor,completed,141.39
+5593,2024-11-04,store,Furniture,completed,232.52
+5752,2024-03-12,app,Accessories,completed,100.56
+5091,2024-08-20,app,Accessories,refunded,101.71
+5809,2024-09-15,store,Electronics,refunded,150.5
+5183,2024-08-26,app,Electronics,refunded,189.74
+5325,2024-09-29,store,Accessories,completed,60.0
+5634,2024-02-05,app,Accessories,completed,50.12
+6094,2024-09-08,app,Furniture,completed,125.02
+5063,2024-10-28,web,Accessories,completed,149.65
+6194,2024-10-07,app,Electronics,completed,189.36
+5636,2024-06-01,app,Accessories,completed,127.15
+5120,2024-09-18,web,Apparel,completed,81.67
+5937,2024-05-22,store,Accessories,completed,102.87
+6119,2024-07-17,store,Apparel,completed,96.75
+5583,2024-07-12,web,Furniture,refunded,201.29
+5523,2024-04-16,store,Apparel,completed,56.98
+5727,2024-11-25,store,Accessories,completed,71.1
+5954,2024-08-07,app,Accessories,refunded,65.73
+6196,2024-09-28,store,Electronics,completed,266.46
+5547,2024-11-09,app,Accessories,completed,131.6
+5250,2024-01-20,app,Furniture,completed,382.84
+5666,2024-10-18,web,Home Decor,completed,59.15
+5990,2024-07-05,store,Apparel,completed,55.3
+5764,2024-11-03,web,Furniture,completed,246.29
+5380,2024-08-23,web,Electronics,completed,31.39
+5696,2024-03-07,web,Apparel,completed,45.57
+5158,2024-04-22,web,Accessories,completed,108.27
+5972,2024-04-14,store,Accessories,refunded,99.81
+5756,2024-05-16,web,Home Decor,completed,73.83
+5505,2024-03-16,app,Accessories,completed,160.4
+5034,2024-03-29,app,Accessories,completed,122.97
+5253,2024-11-18,web,Accessories,refunded,116.11
+5773,2024-03-22,app,Furniture,completed,224.82
+5985,2024-05-19,web,Accessories,completed,146.46
+5303,2024-05-11,web,Furniture,completed,236.8
+5217,2024-08-29,app,Electronics,refunded,202.97
+5432,2024-07-31,web,Apparel,completed,61.65
+5642,2024-04-25,web,Sports,completed,95.43
+5055,2024-08-23,app,Accessories,completed,103.23
+5035,2024-11-27,web,Home Decor,completed,131.32
+6092,2024-06-30,app,Apparel,completed,72.08
+5383,2024-03-21,store,Sports,completed,144.7
+5344,2024-10-29,app,Sports,completed,203.53
+5367,2024-10-24,store,Sports,completed,100.36
+5288,2024-06-08,web,Accessories,completed,121.67
+6189,2024-07-18,app,Electronics,completed,199.86
+5611,2024-06-23,app,Furniture,completed,272.63
+5932,2024-06-30,web,Home Decor,completed,77.41
+5920,2024-07-13,web,Electronics,completed,181.35
+5568,2024-07-18,store,Electronics,completed,95.22
+5597,2024-09-15,app,Apparel,completed,62.44
+5019,2024-01-11,store,Electronics,completed,51.32
+5353,2024-04-28,web,Electronics,completed,207.72
+5732,2024-01-21,app,Furniture,completed,240.98
+5016,2024-02-18,store,Electronics,completed,199.21
+5451,2024-01-06,web,Accessories,completed,53.69
+5175,2024-08-27,store,Accessories,completed,74.13
+5668,2024-02-01,web,Electronics,completed,263.21
+6184,2024-10-19,store,Accessories,completed,148.84
+5948,2024-01-26,web,Electronics,completed,169.43
+5495,2024-10-16,app,Electronics,completed,121.89
+5335,2024-12-03,web,Accessories,completed,104.73
+5196,2024-02-16,store,Accessories,completed,104.04
+6167,2024-12-30,app,Home Decor,completed,79.36
+5141,2024-11-07,store,Apparel,completed,34.46
+5991,2024-05-30,web,Home Decor,completed,111.49
+5716,2024-10-09,app,Sports,completed,124.41
+5057,2024-11-04,web,Electronics,completed,198.09
+5589,2024-06-09,web,Home Decor,completed,115.38
+5331,2024-09-05,web,Home Decor,refunded,111.42
+5840,2024-04-12,store,Furniture,completed,190.82
+5051,2024-07-17,app,Home Decor,completed,140.03
+5983,2024-04-11,app,Apparel,completed,115.75
+5306,2024-05-09,store,Electronics,completed,297.43
+5584,2024-03-08,web,Sports,completed,39.66
+6010,2024-11-20,web,Furniture,completed,225.69
+5319,2024-11-11,app,Accessories,completed,136.4
+6037,2024-09-17,app,Electronics,completed,194.71
+5519,2024-06-19,app,Apparel,completed,105.34
+5112,2024-03-05,app,Accessories,completed,82.75
+6103,2024-09-20,store,Electronics,completed,216.26
+5252,2024-01-06,app,Home Decor,completed,93.3
+5501,2024-06-09,store,Apparel,completed,75.11
+5001,2024-02-24,web,Furniture,completed,243.2
+5729,2024-03-15,app,Furniture,completed,215.5
+5690,2024-01-24,store,Home Decor,completed,73.79
+5617,2024-02-09,store,Sports,completed,169.89
+6004,2024-06-16,store,Furniture,completed,89.15
+6116,2024-11-02,store,Apparel,completed,57.3
+5171,2024-04-29,app,Electronics,completed,188.2
+6016,2024-11-23,app,Accessories,completed,57.24
+5658,2024-10-11,app,Apparel,completed,54.4
+5020,2024-09-28,store,Accessories,completed,70.02
+5330,2024-12-08,app,Sports,completed,64.2
+5204,2024-03-01,web,Apparel,refunded,56.87
+6199,2024-07-08,web,Accessories,completed,83.17
+6011,2024-02-28,web,Accessories,completed,27.48
+5516,2024-05-09,web,Furniture,completed,246.69
+5675,2024-11-06,app,Furniture,completed,261.41
+5693,2024-04-11,web,Accessories,completed,66.85
+5275,2024-02-27,store,Electronics,completed,241.67
+5163,2024-03-04,store,Accessories,completed,101.91
+5629,2024-02-17,store,Electronics,completed,155.42
+5792,2024-02-07,web,Electronics,completed,143.61
+5214,2024-12-05,app,Home Decor,completed,100.43
+5092,2024-09-15,app,Furniture,completed,178.35
+6083,2024-04-06,store,Electronics,refunded,141.4
+5287,2024-05-13,app,Electronics,completed,153.95
+5798,2024-06-23,store,Accessories,completed,49.08
+5148,2024-04-16,app,Furniture,completed,271.49
+6093,2024-04-18,web,Home Decor,completed,99.77
+5127,2024-11-05,store,Furniture,completed,368.85
+5062,2024-01-13,app,Electronics,completed,265.76
+6188,2024-01-10,web,Apparel,completed,75.69
+6111,2024-09-04,store,Furniture,completed,368.74
+5005,2024-07-03,web,Apparel,completed,65.36
+6107,2024-11-12,app,Apparel,completed,71.28
+6105,2024-07-25,web,Furniture,completed,370.44
+5320,2024-08-30,app,Furniture,completed,250.78
+5071,2024-10-02,store,Sports,completed,-97.59
+5293,2024-08-21,store,Sports,refunded,122.24
+5540,2024-11-28,app,Electronics,completed,232.96
+5814,2024-12-07,store,Electronics,completed,204.58
+5246,2024-11-29,web,Sports,completed,115.74
+5710,2024-02-28,app,Electronics,completed,73.28
+5282,2024-04-05,store,Electronics,completed,253.52
+5381,2024-06-06,app,Home Decor,completed,88.2
+5528,2024-06-17,app,Furniture,completed,237.32
+5223,2024-06-07,web,Accessories,completed,110.53
+6084,2024-03-04,store,Accessories,completed,62.88
+5817,2024-03-12,store,Accessories,refunded,127.77
+5255,2024-01-19,web,Furniture,completed,237.29
+5619,2024-08-16,store,Electronics,completed,226.22
+5213,2024-05-12,store,Electronics,completed,151.51
+5024,2024-09-13,web,Electronics,completed,151.99
+5087,2024-01-18,app,Home Decor,refunded,70.31
+5321,2024-11-20,app,Home Decor,completed,76.02
+5946,2024-10-31,web,Furniture,completed,363.03
+5208,2024-07-29,web,Electronics,completed,270.86
+5857,2024-09-02,web,Accessories,completed,115.96
+5029,2024-11-09,app,Accessories,completed,81.94
+5514,2024-11-05,web,Accessories,completed,103.17
+6068,2024-08-12,app,Electronics,completed,276.04
+5363,2024-08-04,web,Home Decor,completed,123.36
+5615,2024-04-18,app,Home Decor,completed,111.53
+6048,2024-08-04,web,Apparel,completed,86.35
+5868,2024-03-16,web,Electronics,completed,128.14
+6154,2024-11-27,store,Furniture,completed,267.07
+5851,2024-12-03,web,Home Decor,refunded,67.91
+5769,2024-01-09,store,Electronics,refunded,207.2
+6008,2024-07-14,app,Accessories,completed,108.33
+5580,2024-12-20,web,Electronics,completed,189.34
+6079,2024-12-27,web,Apparel,refunded,80.37
+5722,2024-10-25,app,Home Decor,completed,87.85
+5602,2024-10-21,web,Furniture,completed,257.13
+6035,2024-01-12,store,Electronics,completed,243.37
+6047,2024-03-27,store,Furniture,completed,165.95
+6130,2024-07-20,web,Apparel,completed,31.08
+5473,2024-09-20,app,Home Decor,completed,129.5
+5126,2024-10-13,app,Electronics,completed,132.39
+5542,2024-10-31,web,Sports,completed,108.47
+5810,2024-01-21,app,Apparel,completed,45.35
+5667,2024-02-14,web,Electronics,completed,225.62
+5652,2024-05-02,store,Apparel,completed,109.94
+5400,2024-04-20,web,Electronics,completed,131.54
+5341,2024-09-04,web,Accessories,completed,97.75
+5485,2024-08-13,web,Electronics,completed,183.58
+5941,2024-10-24,store,Apparel,completed,37.47
+5281,2024-08-22,store,Electronics,completed,110.33
+5770,2024-02-12,app,Furniture,refunded,281.83
+5226,2024-04-02,web,Furniture,completed,140.22
+5702,2024-08-17,app,Electronics,completed,216.88
+5438,2024-09-03,app,Home Decor,refunded,72.05
+5889,2024-08-29,app,Furniture,completed,287.13
+5392,2024-11-10,store,Electronics,completed,228.11
+5193,2024-01-30,web,Sports,completed,123.11
+5422,2024-08-24,web,Electronics,completed,180.75
+5608,2024-02-23,store,Home Decor,completed,124.09
+5585,2024-11-09,web,Accessories,completed,111.4
+5755,2024-03-28,web,Furniture,completed,351.2
+5262,2024-06-30,app,Home Decor,completed,86.38
+6156,2024-12-11,web,Accessories,completed,103.84
+6096,2024-11-02,store,Apparel,completed,21.74
+5460,2024-12-02,web,Accessories,completed,129.39
+5102,2024-03-05,store,Apparel,completed,50.24
+5453,2024-06-27,web,Apparel,completed,58.02
+5829,2024-07-03,store,Accessories,completed,157.55
+5434,2024-03-23,app,Furniture,completed,256.13
+5146,2024-03-28,app,Furniture,completed,275.43
+5145,2024-05-27,app,Accessories,refunded,124.11
+5599,2024-11-09,store,Apparel,completed,60.54
+5135,2024-03-20,app,Accessories,completed,45.0
+6139,2024-03-10,web,Home Decor,completed,119.44
+5546,2024-07-22,app,Accessories,completed,114.96
+6042,2024-10-27,store,Accessories,completed,123.39
+5674,2024-02-08,app,Accessories,completed,88.4
+5017,2024-11-11,web,Sports,completed,140.34
+5439,2024-11-17,store,Apparel,completed,82.68
+5491,2024-04-25,store,Furniture,completed,376.32
+5081,2024-11-17,web,Electronics,refunded,214.45
+5119,2024-08-05,web,Apparel,completed,70.54
+5360,2024-08-17,app,Furniture,completed,147.59
+5999,2024-10-01,store,Electronics,refunded,141.46
+5676,2024-02-22,store,Furniture,completed,341.72
+5697,2024-05-16,app,Home Decor,completed,93.07
+5066,2024-01-21,app,Electronics,completed,5
+5366,2024-12-01,web,Electronics,completed,103.23
+5509,2024-01-10,app,Electronics,completed,205.85
+5132,2024-06-06,app,Electronics,completed,135.81
+6028,2024-09-05,store,Electronics,completed,226.1
+5446,2024-10-04,store,Electronics,completed,86.16
+5036,2024-12-26,store,Accessories,completed,5
+5399,2024-06-30,app,Electronics,completed,294.61
+5159,2024-12-06,store,Accessories,completed,89.44
+5414,2024-02-11,store,Furniture,completed,311.62
+5338,2024-10-29,store,Electronics,refunded,210.11
+5276,2024-01-29,web,Accessories,completed,120.52
+5592,2024-07-28,app,Apparel,completed,32.89
+6087,2024-01-13,store,Electronics,completed,74.92
+5894,2024-02-09,store,Home Decor,completed,118.57
+5628,2024-05-18,store,Electronics,completed,313.15
+5046,2024-03-11,web,Electronics,completed,272.79
+5673,2024-02-12,app,Electronics,completed,285.11
+5106,2024-01-21,app,Electronics,completed,124.76
+5374,2024-08-17,app,Accessories,completed,160.41
+5521,2024-10-11,app,Sports,completed,193.1
+5053,2024-08-20,web,Home Decor,completed,83.32
+5964,2024-07-24,store,Furniture,completed,241.89
+5892,2024-03-29,web,Apparel,completed,88.18
+5987,2024-01-14,web,Furniture,completed,230.39
+5793,2024-06-27,web,Furniture,refunded,357.32
+5131,2024-05-29,web,Furniture,completed,409.72
+5310,2024-03-30,web,Electronics,completed,145.11
+6009,2024-04-28,app,Furniture,completed,208.24
+5663,2024-11-30,store,Accessories,completed,129.24
+5886,2024-08-03,app,Furniture,completed,370.34
+5887,2024-09-20,store,Apparel,completed,91.68
+5867,2024-06-30,web,Accessories,completed,60.98
+5191,2024-06-16,store,Electronics,completed,115.59
+5042,2024-09-10,app,Apparel,completed,65.67
+5116,2024-11-13,store,Electronics,completed,188.64
+5125,2024-07-01,web,Furniture,completed,146.21
+5479,2024-08-26,store,Accessories,completed,165.47
+5387,2024-02-27,web,Apparel,completed,64.14
+5385,2024-03-18,web,Electronics,completed,167.76
+5929,2024-03-14,web,Electronics,completed,155.37
+5781,2024-12-30,app,Accessories,completed,131.86
+5720,2024-05-16,store,Apparel,completed,95.37
+5047,2024-06-08,web,Sports,completed,44.87
+5630,2024-07-10,web,Electronics,completed,266.18
+6145,2024-09-22,web,Electronics,completed,218.66
+5543,2024-05-21,store,Electronics,completed,88.29
+5918,2024-11-19,store,Electronics,completed,300.84
+6161,2024-01-28,web,Sports,completed,153.6
+5478,2024-09-04,app,Furniture,completed,58.37
+5881,2024-07-16,app,Electronics,completed,137.68
+5058,2024-06-08,store,Accessories,completed,156.88
+5417,2024-01-13,app,Home Decor,completed,90.85
+5023,2024-05-08,store,Accessories,completed,163.2
+5653,2024-10-12,app,Electronics,completed,220.01
+5823,2024-09-06,store,Home Decor,completed,76.28
+6106,2024-07-11,store,Electronics,completed,193.83
+5458,2024-01-22,store,Furniture,completed,330.94
+5896,2024-07-07,store,Apparel,completed,58.6
+5249,2024-08-14,app,Accessories,completed,120.62
+5291,2024-12-07,store,Accessories,completed,105.51
+5883,2024-08-06,app,Electronics,completed,87.82
+5452,2024-02-29,web,Accessories,completed,78.19
+5741,2024-01-30,store,Home Decor,completed,133.9
+5266,2024-03-13,app,Apparel,completed,81.06
+6173,2024-06-23,store,Electronics,completed,208.5
+5877,2024-06-10,store,Electronics,completed,99.83
+6198,2024-10-24,store,Accessories,completed,114.12
+5157,2024-12-09,web,Home Decor,completed,46.81
+5233,2024-04-16,store,Accessories,completed,56.63
+6075,2024-04-11,web,Electronics,completed,170.0
+5304,2024-10-27,app,Sports,completed,157.74
+6165,2024-01-17,web,Home Decor,completed,81.67
+5244,2024-08-01,app,Accessories,completed,111.66
+5768,2024-10-22,app,Electronics,refunded,242.92
+6015,2024-06-25,web,Furniture,completed,162.07
+5220,2024-06-04,app,Electronics,refunded,201.75
+5532,2024-01-11,store,Furniture,completed,302.41
+5043,2024-05-18,app,Electronics,completed,143.76
+5037,2024-08-28,web,Electronics,refunded,230.71
+5847,2024-08-04,app,Electronics,completed,147.58
+5122,2024-06-20,store,Furniture,completed,326.38
+5224,2024-12-16,store,Electronics,completed,226.45
+5709,2024-12-10,web,Electronics,completed,102.22
+5545,2024-11-15,web,Electronics,completed,189.19
+5168,2024-01-26,store,Electronics,completed,252.1
+5997,2024-10-13,web,Home Decor,completed,80.62
+6081,2024-05-23,web,Sports,refunded,145.55
+6071,2024-03-31,store,Electronics,completed,214.27
+5845,2024-08-26,web,Apparel,completed,136.87
+6078,2024-10-19,store,Electronics,refunded,192.14
+5067,2024-06-02,app,Accessories,completed,109.53
+5137,2024-12-16,app,Home Decor,completed,65.84
+5581,2024-09-16,store,Accessories,completed,133.56
+5560,2024-09-21,store,Furniture,completed,338.66
+5271,2024-08-30,app,Accessories,completed,78.0
+6021,2024-01-17,web,Sports,completed,141.14
+5751,2024-06-14,web,Accessories,completed,108.97
+5455,2024-05-27,store,Home Decor,completed,64.45
+6193,2024-06-24,app,Accessories,refunded,140.75
+6163,2024-01-17,app,Furniture,completed,166.32
+5427,2024-09-26,store,Accessories,completed,76.47
+5620,2024-06-16,store,Furniture,completed,118.16
+5790,2024-09-22,store,Apparel,completed,99.82
+6115,2024-07-12,web,Electronics,completed,117.8
+5786,2024-10-28,app,Accessories,completed,147.65
+5051,2024-07-17,app,Home Decor,completed,140.03
+5837,2024-05-19,app,Accessories,completed,91.88
+6052,2024-11-27,store,Furniture,completed,180.46
+5487,2024-05-15,app,Furniture,completed,210.8
+6132,2024-02-26,app,Furniture,refunded,211.69
+6001,2024-08-16,store,Home Decor,completed,129.41
+5796,2024-09-06,web,Accessories,completed,173.94
+5398,2024-09-18,app,Furniture,completed,215.19
+5953,2024-06-01,app,Electronics,completed,164.01
+5488,2024-09-02,store,Furniture,completed,330.08
+5794,2024-09-08,store,Accessories,completed,119.25
+5080,2024-01-26,store,Accessories,refunded,26.84
+6034,2024-08-23,store,Accessories,completed,55.17
+5988,2024-01-19,app,Furniture,completed,161.67
+5961,2024-10-07,web,Furniture,completed,208.62
+5641,,store,Apparel,completed,99.9
+6127,2024-08-05,web,Electronics,completed,107.72
+5314,2024-02-21,web,Accessories,completed,144.74
+5931,2024-06-25,web,Accessories,completed,149.42
+5925,2024-01-02,store,Electronics,completed,173.13
+5916,2024-05-31,store,Electronics,completed,169.69
+5721,2024-12-08,app,Accessories,completed,12.28
+5748,2024-07-08,store,Apparel,completed,45.52
+5878,2024-09-28,app,Electronics,completed,180.83
+5575,2024-03-12,web,Apparel,completed,37.76
+5323,2024-06-15,app,Home Decor,completed,103.28
+5184,2024-01-01,web,Accessories,completed,92.9
+6113,2024-07-26,app,Electronics,completed,68.19
+5459,2024-10-27,app,Electronics,refunded,86.14
+5846,2024-02-23,web,Home Decor,completed,129.12
+5631,2024-02-24,store,Sports,completed,166.33
+5994,2024-03-21,store,Sports,completed,54.17
+5480,2024-01-25,web,Electronics,completed,249.4
+5618,2024-10-18,app,Electronics,completed,233.23
+5412,2024-01-27,app,Furniture,refunded,292.23
+5576,2024-11-15,app,Apparel,completed,77.01
+5098,2024-05-26,app,Accessories,completed,106.0
+6121,2024-03-16,store,Accessories,completed,177.85
+5044,2024-01-04,app,Sports,completed,67.68
+5418,2024-01-05,web,Electronics,completed,215.2
+5469,2024-08-08,store,Home Decor,completed,116.16
+5348,2024-07-22,web,Accessories,completed,118.9
+5177,2024-03-10,store,Electronics,completed,193.68
+5099,2024-12-02,store,Apparel,refunded,14.26
+5470,2024-04-13,store,Electronics,completed,230.36
+5782,2024-08-20,web,Home Decor,completed,49.95
+5153,2024-05-15,app,Sports,completed,127.91
+5873,2024-02-25,web,Accessories,completed,137.13
+5746,2024-11-23,app,Apparel,completed,91.45
+6058,2024-05-23,web,Home Decor,completed,129.38
+5300,2024-05-27,store,Electronics,completed,205.07
+5100,2024-12-31,store,Home Decor,completed,98.64
+5885,2024-12-15,web,Electronics,completed,264.5
+5088,2024-01-27,app,Apparel,completed,68.58
+5828,2024-07-30,app,Home Decor,completed,26.69
+5849,2024-01-13,web,Furniture,completed,274.01
+5947,2024-12-19,web,Accessories,completed,120.76
+5957,2024-08-01,web,Apparel,completed,50.43
+5395,2024-11-06,web,Accessories,completed,111.44
+5996,2024-11-13,store,Accessories,completed,146.94
+5950,2024-11-01,web,Accessories,completed,95.48
+6080,2024-04-01,web,Furniture,completed,309.23
+5258,2024-07-17,store,Electronics,completed,152.41
+5661,2024-04-30,web,Accessories,completed,168.92
+5365,2024-05-25,app,Electronics,completed,146.98
+5423,2024-02-10,web,Home Decor,completed,120.9
+5060,2024-03-19,store,Accessories,completed,69.01
+5162,2024-10-21,store,Sports,completed,123.75
+6014,2024-02-14,app,Electronics,completed,138.38
+5216,2024-06-07,store,Accessories,completed,149.6
+5577,2024-06-27,store,Electronics,refunded,192.99
+5290,2024-02-19,web,Accessories,completed,126.48
+5893,2024-12-28,app,Accessories,completed,54.8
+5553,2024-06-11,app,Accessories,completed,98.83
+5538,2024-01-03,store,Furniture,completed,113.98
+5657,2024-06-25,app,Furniture,completed,134.2
+5783,2024-07-20,store,Electronics,completed,163.54
+5285,2024-06-09,app,Apparel,completed,72.42
+5789,2024-10-05,app,Furniture,completed,179.99
+5010,2024-07-05,store,Accessories,completed,89.3
+5714,2024-07-29,app,Electronics,completed,201.89
+5464,2024-08-11,web,Home Decor,completed,72.56
+5566,2024-03-07,app,Electronics,completed,204.97
+6056,2024-02-22,app,Electronics,completed,125.02
+5007,2024-10-31,store,Electronics,refunded,215.16
+6135,2024-08-03,app,Electronics,completed,266.23
+5839,2024-04-28,web,Home Decor,refunded,84.13
+6133,2024-09-07,web,Electronics,completed,48.19
+5511,2024-07-19,store,Accessories,completed,77.71
+5498,2024-01-07,web,Sports,completed,42.3
+6031,2024-09-02,web,Accessories,completed,74.5
+5327,2024-08-23,web,Electronics,completed,133.06
+5238,2024-11-16,web,Home Decor,completed,83.27
+6062,2024-07-13,store,Sports,completed,226.72
+5084,2024-11-30,web,Accessories,completed,43.18
+5578,2024-11-16,web,Accessories,completed,138.19
+6160,2024-11-30,web,Electronics,refunded,187.8
+5956,2024-11-26,web,Apparel,completed,80.43
+5806,2024-01-19,web,Electronics,completed,178.87
+5871,2024-04-19,store,Electronics,completed,247.14
+5949,2024-04-18,app,Sports,completed,148.52
+5301,2024-08-07,web,Furniture,completed ,221.72
+6023,2024-05-17,store,Apparel,completed,66.19
+5518,2024-01-16,web,Apparel,completed,37.18
+5993,2024-03-11,web,Apparel,completed,48.75
+5045,2024-07-22,store,Electronics,completed,154.07
+5911,2024-08-14,store,Electronics,refunded,189.91
+5508,2024-05-03,store,Apparel,completed,77.97
+6155,2024-05-01,web,Electronics,completed,184.53
+5650,2024-12-23,web,Apparel,completed,43.14
+5977,2024-09-02,web,Furniture,completed,295.53
+5442,2024-08-13,app,Accessories,completed,129.33
+5054,2024-11-05,store,Furniture,completed,233.18
+5294,2024-10-11,store,Accessories,refunded,152.81
+5484,2024-11-13,app,Accessories,completed,162.34
+5324,2024-05-10,store,Electronics,completed,238.74
+5492,2024-09-27,app,Apparel,completed,41.51
+5899,2024-02-01,app,Electronics,completed,255.37
+5124,2024-07-12,app,Electronics,completed,198.42
+6019,2024-10-03,store,Apparel,completed,46.69
+6144,2024-05-03,web,Electronics,completed,197.15
+5689,2024-01-23,app,Home Decor,completed,89.56
+5562,2024-11-26,store,Electronics,completed,115.72
+5150,2024-07-30,app,Electronics,completed,316.35
+5140,2024-12-03,store,Sports,completed,107.59
+6073,2024-04-11,store,Electronics,completed,222.47
+5117,2024-03-23,web,Accessories,completed,90.41
+5785,2024-12-28,web,Electronics,completed,133.19
+5906,2024-04-05,store,Furniture,refunded,268.95
+5986,2024-06-18,store,Furniture,completed,264.29
+5242,2024-12-20,web,Accessories,completed,116.37
+5279,2024-02-06,store,Home Decor,completed,116.1
+6177,2024-04-19,store,Furniture,refunded,168.72
+5342,2024-06-03,store,Furniture,completed,325.0
+5474,2024-08-06,web,Home Decor,completed,99.88
+5142,2024-08-26,store,Home Decor,completed,98.91
+5437,2024-07-17,web,Accessories,completed,102.39
+5706,2024-12-15,web,Accessories,completed,18.17
+5912,2024-10-22,web,Furniture,completed,256.79
+5818,2024-07-01,app,Furniture,completed,203.85
+5118,2024-09-26,store,Electronics,completed,131.94
+5192,2024-08-21,web,Home Decor,completed,70.95
+5552,2024-09-22,app,Accessories,completed,115.58
+5085,2024-01-31,app,Electronics,completed,190.37
+5059,2024-03-09,app,Home Decor,completed,104.48
+5510,2024-05-18,app,Furniture,completed,343.43
+5638,2024-03-01,store,Electronics,completed,109.17
+5095,2024-02-05,app,Apparel,completed,97.83
+5659,2024-07-10,store,Furniture,completed,185.56
+6051,2024-01-29,web,Home Decor,completed,103.15
+5073,2024-02-16,app,Home Decor,refunded,71.31
+5156,2024-01-11,web,Apparel,refunded,92.97
+5389,2024-05-06,app,Home Decor,completed,73.03
+6123,2024-07-15,web,Accessories,completed,63.86
+5644,2024-08-24,app,Accessories,completed,141.9
+6055,2024-11-14,app,Electronics,completed,108.28
+5778,2024-02-13,app,Apparel,completed,89.7
+5863,2024-09-22,store,Furniture,completed,206.61
+5731,2024-08-07,app,Electronics,completed,144.8
+5665,2024-01-28,app,Sports,completed,181.41
+5980,2024-04-07,web,Electronics,completed,21.9
+6147,2024-04-10,app,Accessories,completed,192.24
+5403,2024-01-01,store,Accessories,completed,81.7
+6064,2024-12-26,store,Accessories,completed,138.23
+6022,2024-06-05,web,Furniture,completed,224.67
+5094,2024-06-12,web,Electronics,completed,208.65
+5138,2024-02-22,store,Sports,completed,143.1
+6074,2024-11-14,store,Apparel,completed,88.75
+5962,2024-04-24,app,Electronics,completed,152.06
+5820,2024-12-10,web,Accessories,completed,109.03
+5700,2024-01-16,store,Home Decor,completed,83.72
+5299,2024-08-13,app,Electronics,completed,150.56
+5802,2024-02-17,app,Accessories,completed,129.19
+5134,2024-05-23,app,Home Decor,completed,88.85
+5070,2024-05-03,web,Accessories,completed,46.0
+5264,2024-10-30,app,Accessories,completed,104.45
+5169,2024-02-06,web,Furniture,completed,94.57
+5670,2024-11-09,web,Apparel,completed,133.67
+5207,2024-10-19,web,Furniture,completed,252.92
+6007,2024-04-17,web,Accessories,completed,129.6
+5981,2024-11-09,web,Accessories,completed,169.79
+5339,2024-03-26,store,Electronics,completed,165.41
+5349,2024-10-11,web,Apparel,completed,74.25
+5443,2024-07-05,app,Apparel,completed,58.45
+5050,2024-01-16,app,Electronics,completed,37.44
+5355,2024-04-19,app,Accessories,completed,86.38
+5606,2024-05-23,web,Accessories,completed,148.87
+5743,2024-05-23,app,Apparel,completed,73.51
+5388,2024-11-25,app,Sports,completed,111.99
+6036,2024-03-03,web,Electronics,completed,103.82
+6006,2024-09-18,store,Accessories,completed,89.37
+5075,2024-02-03,web,Furniture,completed,365.18
+5144,2024-05-20,store,Accessories,completed,5
+5915,2024-05-11,web,Electronics,completed,168.41
+6122,2024-03-17,app,Furniture,completed,149.93
+5979,2024-03-24,app,Apparel,completed,93.56
+5030,2024-05-14,app,Apparel,completed,54.26
+5240,2024-12-04,web,Electronics,completed,227.04
+5605,2024-05-28,app,Furniture,completed,259.73
+5199,2024-03-11,app,Home Decor,completed,79.34
+5357,2024-09-01,store,Electronics,completed,112.97
+6195,2024-08-03,store,Furniture,completed,273.75
+5609,2024-11-20,store,Electronics,completed,356.9
+5009,2024-02-18,web,Home Decor,completed,84.36
+5595,2024-08-17,web,Home Decor,refunded,90.91
+5919,2024-06-30,web,Electronics,completed,213.74
+6061,2024-10-20,web,Home Decor,completed,34.82
+5322,2024-11-29,app,Accessories,completed,116.31
+5841,2024-04-10,web,Accessories,completed,185.36
+5462,2024-10-03,store,Accessories,completed,82.09
+6186,2024-04-09,app,Electronics,completed,236.94
+6076,2024-11-22,web,Electronics,refunded,270.77
+5351,2024-10-03,app,Accessories,completed,160.6
+5172,2024-04-23,store,Apparel,completed,132.94
+5604,2024-09-11,store,Home Decor,completed,63.27
+5711,2024-03-14,web,Electronics,refunded,300.62
+6060,2024-06-08,app,Apparel,completed,93.88
+5154,2024-05-09,web,Electronics,completed,117.05
+5942,2024-06-13,app,Apparel,completed,20.38
+5718,2024-06-15,store,Apparel,completed,90.21
+5787,2024-02-27,web,Accessories,completed,143.94
+5640,2024-02-04,web,Accessories,completed,94.68
+5333,2024-10-15,store,Accessories,completed,22.15
+5421,2024-07-14,store,Electronics,completed,-129.89
+5541,2024-11-11,store,Apparel,completed,100.55
+5352,2024-12-17,store,Accessories,completed,143.48
+5210,2024-08-09,app,Accessories,completed,121.66
+5968,2024-12-05,store,Home Decor,completed,6.38
+5632,2024-06-18,app,Home Decor,completed,99.39
+5358,2024-04-01,web,Electronics,completed,193.54
+5494,2024-03-27,store,Sports,completed,134.68
+5206,2024-03-24,store,Sports,completed,98.38
+5444,2024-10-17,store,Electronics,completed,179.47
+5672,2024-02-21,web,Furniture,completed,157.87
+5637,2024-04-17,store,Electronics,completed,224.9
+5343,2024-04-01,app,Apparel,completed,94.55
+5861,2024-03-13,web,Furniture,completed,235.67
+5103,2024-11-28,app,Sports,completed,104.94
+5507,2024-06-30,store,Sports,completed,125.43
+5556,2024-10-20,web,Accessories,completed,89.75
+5854,2024-09-28,store,Sports,completed,108.14
+5922,2024-12-26,app,Accessories,completed,84.14
+5565,2024-11-08,web,Accessories,completed,44.97
+5669,2024-12-23,web,Furniture,completed,215.19
+5805,2024-12-12,web,Sports,completed,110.26
+5816,2024-01-12,web,Home Decor,completed,89.78
+6134,2024-03-22,web,Accessories,completed,118.91
+5101,,app,Electronics,completed,179.3
+5955,2024-11-20,app,Electronics,completed,126.46
+6099,2024-04-29,store,Electronics,completed,143.37
+6024,2024-02-22,store,Furniture,completed,131.39
+5517,2024-09-27,store,Apparel,completed,37.42
+5313,2024-06-04,app,Accessories,completed,99.25
+5838,2024-10-30,app,Home Decor,completed,100.82
+6097,2024-08-26,web,Home Decor,completed,44.03
+6197,2024-01-04,store,Electronics,completed,184.85
+5772,2024-08-10,app,Sports,completed,167.23
+5369,2024-09-29,app,Electronics,completed,195.68
+5018,2024-08-13,store,Accessories,completed,112.89
+5554,2024-09-26,store,Furniture,completed,256.04
+6020,2024-06-17,store,Accessories,completed,65.95
+5147,2024-10-29,web,Sports,completed,132.72
+5550,2024-03-25,app,Electronics,completed,222.66
+5651,2024-01-09,store,Home Decor,completed,131.31
+5807,2024-04-19,web,Electronics,completed,180.39
+5970,2024-10-26,web,Electronics,completed,251.92
+5898,2024-02-08,web,Apparel,completed,95.7
+5879,2024-06-28,app,Sports,completed,124.07
+5205,2024-10-08,app,Electronics,refunded,121.76
+5607,2024-03-22,app,Electronics,completed,175.95
+5737,2024-11-17,store,Furniture,completed,127.09
+5390,2024-11-11,web,Electronics,completed,146.79
+5524,2024-03-08,app,Home Decor,completed,70.3
+6175,2024-04-09,app,Apparel,completed,69.62
+6050,2024-04-16,app,Sports,completed,116.42
+6001,2024-08-16,store,Home Decor,completed,129.41
+5350,2024-11-10,store,Sports,completed,113.84
+5384,2024-06-23,web,Home Decor,completed,19.39
+5006,2024-05-20,app,Accessories,completed,90.33
+5965,2024-07-29,app,Apparel,completed,126.23
+5822,2024-10-23,app,Electronics,completed,248.08
+5274,2024-09-01,web,Accessories,completed,47.16
+5012,2024-09-13,app,Electronics,completed,263.22
+5221,2024-09-25,store,Accessories,completed,162.99
+5225,2024-05-09,store,Apparel,completed,118.52
+5180,2024-04-25,store,Accessories,completed,121.03
+5391,2024-10-06,store,Sports,completed,150.89
+6049,2024-04-05,store,Electronics,completed,255.69
+5359,2024-01-08,app,Home Decor,completed,70.75
+5182,2024-10-25,app,Sports,completed,170.49
+6104,2024-01-23,store,Accessories,refunded,40.61
+5646,2024-10-11,app,Apparel,completed,105.6
+5848,2024-01-23,web,Sports,completed,162.9
+6102,2024-05-29,app,Electronics,completed,158.15
+5858,2024-11-24,web,Electronics,completed,259.03
+5938,2024-01-30,web,Accessories,completed,71.24
+5151,2024-09-10,store,Accessories,completed,103.0
+5679,2024-07-27,store,Sports,completed,161.52
+6003,2024-09-05,app,Electronics,refunded,283.4
+6043,2024-09-28,app,Accessories,completed,71.12
+6190,2024-05-28,app,Home Decor,completed,122.26
+5025,2024-12-14,web,Sports,completed,102.59
+5278,2024-12-25,web,Electronics,completed,138.71
+6138,2024-02-02,app,Furniture,completed,114.2
+5780,2024-06-22,store,Accessories,completed,107.39
+5745,2024-08-09,app,Electronics,refunded,103.86
+5959,2024-07-12,web,Furniture,completed,190.93
+6185,2024-03-05,store,Sports,completed,83.18
+5855,2024-11-13,store,Accessories,completed,113.64
+5500,2024-11-20,store,Electronics,completed,195.91
+5160,2024-08-09,app,Apparel,completed,97.78
+5758,2024-12-13,store,Electronics,completed,191.17
+5186,2024-01-03,store,Home Decor,completed,103.13
+5236,2024-04-20,store,Electronics,completed,233.26
+6183,2024-07-31,web,Electronics,completed,74.42
+5708,2024-12-18,store,Electronics,completed,160.15
+5200,2024-08-01,web,Electronics,completed,134.7
+5909,2024-04-18,store,Electronics,completed,126.35
+5493,2024-06-05,app,Sports,completed,90.63
+6140,2024-07-18,web,Accessories,completed,116.97
+5078,2024-09-30,app,Electronics,completed,196.21
+6077,2024-01-24,app,Electronics,completed,147.26
+5795,2024-09-07,app,Electronics,completed,58.03
+6032,2024-05-01,app,Electronics,completed,116.52
+5761,2024-04-28,app,Furniture,completed,271.1
+5501,2024-06-09,store,Apparel,completed,75.11
+5936,2024-09-30,app,Electronics,completed,209.41
+5963,2024-09-22,store,Electronics,completed,181.02
+5377,2024-01-21,app,Electronics,completed,181.68
+5751,2024-06-14,web,Accessories,completed,108.97
+5512,2024-09-05,app,Accessories,completed,68.33
+5891,2024-06-11,store,Electronics,completed,176.82
+5831,2024-07-31,store,Accessories,completed,137.8
+6150,2024-06-07,app,Furniture,completed,163.07
+5022,2024-10-27,store,Electronics,completed,202.62
+5093,2024-09-09,store,Furniture,completed,450.85
+5573,2024-07-29,web,Electronics,completed,145.89
+5624,2024-12-12,store,Electronics,refunded,235.19
+5874,2024-05-04,web,Furniture,completed,252.99
+5445,2024-08-30,store,Furniture,completed,136.85
+6168,2024-04-24,web,Apparel,completed,118.29
+5072,2024-11-16,web,Electronics,completed,159.26
+5660,2024-02-07,web,Furniture,completed,96.99
+5404,2024-04-20,web,Apparel,completed,76.96
+5801,2024-03-22,app,Accessories,completed,-94.72
+5061,2024-09-05,app,Electronics,completed,154.6
+5515,2024-05-04,store,Furniture,completed,284.8
+5468,2024-07-03,store,Sports,completed,109.21
+5952,2024-05-31,web,Accessories,completed,97.03
+5482,2024-02-18,web,Accessories,completed,125.85
+5904,2024-09-07,app,Furniture,completed,343.43
+5370,2024-04-24,web,Apparel,completed,91.16
+6157,2024-10-21,app,Accessories,completed,150.14
+5876,2024-11-04,store,Sports,refunded,92.19
+5354,2024-04-24,app,Electronics,completed,163.49
+5969,2024-06-14,app,Home Decor,completed,110.43
+5429,2024-03-31,store,Furniture,completed,256.73
+5231,2024-07-05,app,Electronics,refunded,234.25
+5989,2024-11-11,store,Accessories,completed,101.84
+6200,2024-05-28,store,Electronics,completed,228.96
+6178,2024-10-08,app,Furniture,completed,299.6
+5924,2024-10-26,app,Accessories,completed,104.03
+5622,2024-09-29,web,Electronics,completed,170.03
+5263,2024-06-05,web,Apparel,completed,42.07
+5467,2024-05-25,store,Accessories,completed,56.29
+5409,2024-03-01,store,Furniture,completed,234.16
+5173,2024-05-25,web,Furniture,completed,136.87
+5527,2024-04-17,web,Electronics,completed,271.41
+6191,2024-03-19,web,Electronics,completed,262.54
+5436,2024-07-19,web,Accessories,completed,113.21
+5415,2024-04-22,store,Electronics,completed,225.46
+5591,2024-01-26,app,Electronics,completed,49.4
+5397,2024-07-17,app,Apparel,completed,71.89
+6179,2024-07-11,app,Accessories,refunded,78.46
+5704,2024-10-01,app,Furniture,completed,156.56
+5875,2024-09-04,store,Electronics,refunded,254.37
+5215,2024-01-17,web,Home Decor,completed,87.9
+5520,2024-01-03,web,Furniture,refunded,223.38
+5901,2024-11-12,web,Accessories,completed ,71.43
+5726,2024-12-09,web,Sports,completed,102.41
+5736,2024-04-02,store,Sports,completed,150.42
+5014,2024-10-27,web,Accessories,completed,115.06
+5870,2024-12-25,web,Accessories,completed,122.82
+5128,2024-03-01,web,Sports,completed,173.36
+5309,2024-03-03,web,Sports,completed,53.92
+5945,2024-06-27,app,Furniture,completed,335.55
+5490,2024-12-07,web,Accessories,completed,136.02
+5123,2024-10-20,web,Accessories,completed,90.77
+5766,2024-02-29,store,Electronics,completed,113.56
+5834,2024-08-13,app,Apparel,completed,60.52
+5155,2024-02-08,web,Accessories,completed,41.8
+5862,2024-04-04,web,Electronics,completed,152.71
+5648,2024-12-21,store,Accessories,completed,158.73
+5503,2024-07-25,app,Sports,completed,87.58
+5181,2024-11-16,web,Electronics,completed,143.22
+5260,2024-06-14,store,Furniture,completed,88.99
+5064,2024-06-28,web,Accessories,completed,53.66
+5753,2024-10-03,store,Home Decor,completed,83.99
+5943,2024-04-20,web,Apparel,completed,36.28
+6141,2024-08-17,web,Sports,completed,212.65
+6027,2024-03-26,store,Furniture,completed,266.63
+5268,2024-05-15,store,Apparel,completed,86.29
+5286,2024-10-14,web,Apparel,completed,65.39
+5579,2024-03-25,store,Electronics,refunded,85.81
+5923,2024-09-25,store,Sports,completed,129.65
+5897,2024-01-24,store,Electronics,completed,180.49
