@@ -1,0 +1,169 @@
+{
+ "raw_rows": 1206,
+ "missing_dates": 5,
+ "dup_rows": 6,
+ "nonpositive": 5,
+ "status_values": [
+  "completed",
+  "completed ",
+  "refunded"
+ ],
+ "max_amount": 14500.0,
+ "median_amount": 124.4,
+ "mean_amount": 153.37,
+ "steps": [
+  [
+   "raw file",
+   1206,
+   1206,
+   "start"
+  ],
+  [
+   "strip spaces in status",
+   1206,
+   1206,
+   "no rows removed; 3 values were \"completed \" with a trailing space"
+  ],
+  [
+   "drop exact duplicate rows",
+   1206,
+   1200,
+   "same order_id and identical fields = double-loaded"
+  ],
+  [
+   "drop rows with missing order_date",
+   1200,
+   1195,
+   "cannot be placed in any month; groupby would drop them silently"
+  ],
+  [
+   "drop amount <= 0",
+   1195,
+   1190,
+   "zero/negative amounts are not sales"
+  ],
+  [
+   "keep status = completed for revenue",
+   1190,
+   1094,
+   "refunded orders are not revenue (see decision_log)"
+  ]
+ ],
+ "clean_rows": 1094,
+ "latest": "2024-12",
+ "prev": "2024-11",
+ "latest_total": 9589.94,
+ "prev_total": 13787.39,
+ "mom_pct": -30.4,
+ "year_total": 169582.52,
+ "monthly": {
+  "2024-01": 13195.53,
+  "2024-02": 10787.84,
+  "2024-03": 14385.32,
+  "2024-04": 13675.77,
+  "2024-05": 14599.32,
+  "2024-06": 27525.26,
+  "2024-07": 12705.47,
+  "2024-08": 12061.0,
+  "2024-09": 14183.59,
+  "2024-10": 13086.09,
+  "2024-11": 13787.39,
+  "2024-12": 9589.94
+ },
+ "cat": {
+  "Electronics": 67316.28,
+  "Furniture": 40281.47,
+  "Accessories": 28710.83,
+  "Sports": 12667.97,
+  "Apparel": 10876.08,
+  "Home Decor": 9729.89
+ },
+ "share": {
+  "Electronics": 39.7,
+  "Furniture": 23.8,
+  "Accessories": 16.9,
+  "Sports": 7.5,
+  "Apparel": 6.4,
+  "Home Decor": 5.7
+ },
+ "top3": {
+  "Electronics": 39.7,
+  "Furniture": 23.8,
+  "Accessories": 16.9
+ },
+ "lowest": "Home Decor",
+ "lowest_share": 5.7,
+ "half": {
+  "Accessories": {
+   "H1": 11814.42,
+   "H2": 16896.41,
+   "change_%": 43.0
+  },
+  "Apparel": {
+   "H1": 5865.6,
+   "H2": 5010.48,
+   "change_%": -14.6
+  },
+  "Electronics": {
+   "H1": 42105.17,
+   "H2": 25211.11,
+   "change_%": -40.1
+  },
+  "Furniture": {
+   "H1": 22324.61,
+   "H2": 17956.86,
+   "change_%": -19.6
+  },
+  "Home Decor": {
+   "H1": 6053.02,
+   "H2": 3676.87,
+   "change_%": -39.3
+  },
+  "Sports": {
+   "H1": 6006.22,
+   "H2": 6661.75,
+   "change_%": 10.9
+  }
+ },
+ "declining": "Electronics",
+ "declining_pct": -40.1,
+ "naive_year_total": 169842.39,
+ "checks": [
+  [
+   "Dec 2024 total (pandas vs SQL)",
+   9589.94,
+   9589.94,
+   0.0
+  ],
+  [
+   "Dec vs Nov growth % (pandas vs SQL LAG)",
+   -30.4,
+   -30.4,
+   0.0
+  ],
+  [
+   "Full-year total (pandas vs csv+Decimal)",
+   169582.52,
+   169582.52,
+   0.0
+  ],
+  [
+   "Top-3 share Electronics (pandas vs SQL)",
+   39.7,
+   39.7,
+   0.0
+  ],
+  [
+   "Top-3 share Furniture (pandas vs SQL)",
+   23.8,
+   23.8,
+   0.0
+  ],
+  [
+   "Top-3 share Accessories (pandas vs SQL)",
+   16.9,
+   16.9,
+   0.0
+  ]
+ ]
+}
